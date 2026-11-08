@@ -21,6 +21,8 @@ file manager and move your audio files there so you'll see them on the app's mai
 P.S. If the folder doesn't appear right away, allow permissions for media and audio data, then close and reopen the app 
 and check again if the folder is there.
 
+### Download app: [Download](https://vittori02-ui.itch.io/mysong)
+
 ### Some photos
 ![](img1.jpeg) ![](img2.jpeg) ![](img3.jpeg) ![](img5.jpeg) ![](img6.jpeg) ![](img7.jpeg)   
 
